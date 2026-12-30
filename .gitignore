@@ -1,0 +1,12 @@
+# Build artifacts and local release copies (source archive / GitHub repository do not need them)
+/target/
+/app/
+/dist/
+/release/
+/tools/build/
+/tools/downloads/
+*.pyc
+__pycache__/
+.venv/
+*.tmp
+settings.json

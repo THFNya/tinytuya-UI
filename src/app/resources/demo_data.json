@@ -1,0 +1,1997 @@
+{
+  "fetched_at": "2026-12-29T05:10:00Z",
+  "region": "eu",
+  "devices": [
+    {
+      "id": "bf0011223344aabbccddeeff",
+      "name": "Лампа в гостиной",
+      "local_key": "a1b2c3d4e5f60718293a4b5c6d7e8f90",
+      "mac": "a4:c1:38:11:22:33",
+      "uuid": "uuid-lamp-demo-0001",
+      "sn": "SNLAMP0001",
+      "category": "dj",
+      "product_name": "Smart Bulb W1",
+      "product_id": "p_bulb_w1",
+      "biz_type": "0",
+      "model": "W1",
+      "sub": false,
+      "icon": "",
+      "version": "3.4",
+      "last_ip": "192.168.1.44",
+      "ip": "192.168.1.45",
+      "node_id": "",
+      "gateway_id": "",
+      "uid": "eu1234567890demo",
+      "online_cloud": true,
+      "cloud_status": {
+        "success": true,
+        "result": [
+          {
+            "code": "switch_led",
+            "value": true
+          },
+          {
+            "code": "work_mode",
+            "value": "white"
+          },
+          {
+            "code": "bright_value",
+            "value": 720
+          },
+          {
+            "code": "temp_value",
+            "value": 420
+          },
+          {
+            "code": "colour_data",
+            "value": {
+              "h": 0,
+              "s": 0,
+              "v": 100
+            }
+          },
+          {
+            "code": "scene_data",
+            "value": ""
+          },
+          {
+            "code": "countdown_1",
+            "value": 0
+          }
+        ],
+        "t": 1767000000
+      },
+      "cloud_dps": {
+        "switch_led": true,
+        "work_mode": "white",
+        "bright_value": 720,
+        "temp_value": 420,
+        "colour_data": {
+          "h": 0,
+          "s": 0,
+          "v": 100
+        },
+        "scene_data": "",
+        "countdown_1": 0
+      },
+      "functions": {
+        "success": true,
+        "result": {
+          "functions": [
+            {
+              "code": "switch_led",
+              "dp_id": 20,
+              "type": "Boolean",
+              "values": "{}"
+            },
+            {
+              "code": "work_mode",
+              "dp_id": 21,
+              "type": "Enum",
+              "values": "{\"range\":[\"white\",\"colour\",\"scene\",\"music\"]}"
+            },
+            {
+              "code": "bright_value",
+              "dp_id": 22,
+              "type": "Integer",
+              "values": "{\"min\":10,\"max\":1000,\"scale\":0,\"step\":1}"
+            },
+            {
+              "code": "temp_value",
+              "dp_id": 23,
+              "type": "Integer",
+              "values": "{\"min\":0,\"max\":1000,\"scale\":0,\"step\":1}"
+            },
+            {
+              "code": "colour_data",
+              "dp_id": 24,
+              "type": "Json",
+              "values": "{}"
+            },
+            {
+              "code": "scene_data",
+              "dp_id": 25,
+              "type": "Json",
+              "values": "{}"
+            },
+            {
+              "code": "countdown_1",
+              "dp_id": 26,
+              "type": "Integer",
+              "values": "{\"min\":0,\"max\":86400,\"scale\":0,\"step\":1,\"unit\":\"s\"}"
+            }
+          ]
+        }
+      },
+      "properties": {
+        "success": true,
+        "result": {
+          "category": "dj",
+          "functions": [
+            {
+              "code": "switch_led",
+              "dp_id": 20,
+              "type": "Boolean",
+              "values": "{}"
+            },
+            {
+              "code": "work_mode",
+              "dp_id": 21,
+              "type": "Enum",
+              "values": "{\"range\":[\"white\",\"colour\",\"scene\",\"music\"]}"
+            },
+            {
+              "code": "bright_value",
+              "dp_id": 22,
+              "type": "Integer",
+              "values": "{\"min\":10,\"max\":1000,\"scale\":0,\"step\":1}"
+            },
+            {
+              "code": "temp_value",
+              "dp_id": 23,
+              "type": "Integer",
+              "values": "{\"min\":0,\"max\":1000,\"scale\":0,\"step\":1}"
+            },
+            {
+              "code": "colour_data",
+              "dp_id": 24,
+              "type": "Json",
+              "values": "{}"
+            },
+            {
+              "code": "scene_data",
+              "dp_id": 25,
+              "type": "Json",
+              "values": "{}"
+            },
+            {
+              "code": "countdown_1",
+              "dp_id": 26,
+              "type": "Integer",
+              "values": "{\"min\":0,\"max\":86400,\"scale\":0,\"step\":1,\"unit\":\"s\"}"
+            }
+          ],
+          "status": [
+            {
+              "code": "switch_led",
+              "dp_id": 20,
+              "type": "Boolean",
+              "values": "{}"
+            },
+            {
+              "code": "work_mode",
+              "dp_id": 21,
+              "type": "Enum",
+              "values": "{\"range\":[\"white\",\"colour\",\"scene\",\"music\"]}"
+            },
+            {
+              "code": "bright_value",
+              "dp_id": 22,
+              "type": "Integer",
+              "values": "{\"min\":10,\"max\":1000,\"scale\":0,\"step\":1}"
+            },
+            {
+              "code": "temp_value",
+              "dp_id": 23,
+              "type": "Integer",
+              "values": "{\"min\":0,\"max\":1000,\"scale\":0,\"step\":1}"
+            },
+            {
+              "code": "colour_data",
+              "dp_id": 24,
+              "type": "Json",
+              "values": "{}"
+            },
+            {
+              "code": "scene_data",
+              "dp_id": 25,
+              "type": "Json",
+              "values": "{}"
+            },
+            {
+              "code": "countdown_1",
+              "dp_id": 26,
+              "type": "Integer",
+              "values": "{\"min\":0,\"max\":86400,\"scale\":0,\"step\":1,\"unit\":\"s\"}"
+            },
+            {
+              "code": "control_data",
+              "dp_id": 28,
+              "type": "Json",
+              "values": "{}"
+            }
+          ]
+        }
+      },
+      "spec": {
+        "success": true,
+        "result": {
+          "category": "dj",
+          "functions": [
+            {
+              "code": "switch_led",
+              "dp_id": 20,
+              "type": "Boolean",
+              "values": "{}"
+            },
+            {
+              "code": "work_mode",
+              "dp_id": 21,
+              "type": "Enum",
+              "values": "{\"range\":[\"white\",\"colour\",\"scene\",\"music\"]}"
+            },
+            {
+              "code": "bright_value",
+              "dp_id": 22,
+              "type": "Integer",
+              "values": "{\"min\":10,\"max\":1000,\"scale\":0,\"step\":1}"
+            },
+            {
+              "code": "temp_value",
+              "dp_id": 23,
+              "type": "Integer",
+              "values": "{\"min\":0,\"max\":1000,\"scale\":0,\"step\":1}"
+            },
+            {
+              "code": "colour_data",
+              "dp_id": 24,
+              "type": "Json",
+              "values": "{}"
+            },
+            {
+              "code": "scene_data",
+              "dp_id": 25,
+              "type": "Json",
+              "values": "{}"
+            },
+            {
+              "code": "countdown_1",
+              "dp_id": 26,
+              "type": "Integer",
+              "values": "{\"min\":0,\"max\":86400,\"scale\":0,\"step\":1,\"unit\":\"s\"}"
+            }
+          ],
+          "status": [
+            {
+              "code": "switch_led",
+              "dp_id": 20,
+              "type": "Boolean",
+              "values": "{}"
+            },
+            {
+              "code": "work_mode",
+              "dp_id": 21,
+              "type": "Enum",
+              "values": "{\"range\":[\"white\",\"colour\",\"scene\",\"music\"]}"
+            },
+            {
+              "code": "bright_value",
+              "dp_id": 22,
+              "type": "Integer",
+              "values": "{\"min\":10,\"max\":1000,\"scale\":0,\"step\":1}"
+            },
+            {
+              "code": "temp_value",
+              "dp_id": 23,
+              "type": "Integer",
+              "values": "{\"min\":0,\"max\":1000,\"scale\":0,\"step\":1}"
+            },
+            {
+              "code": "colour_data",
+              "dp_id": 24,
+              "type": "Json",
+              "values": "{}"
+            },
+            {
+              "code": "scene_data",
+              "dp_id": 25,
+              "type": "Json",
+              "values": "{}"
+            },
+            {
+              "code": "countdown_1",
+              "dp_id": 26,
+              "type": "Integer",
+              "values": "{\"min\":0,\"max\":86400,\"scale\":0,\"step\":1,\"unit\":\"s\"}"
+            },
+            {
+              "code": "control_data",
+              "dp_id": 28,
+              "type": "Json",
+              "values": "{}"
+            }
+          ]
+        },
+        "t": 1767000000
+      },
+      "schema": [
+        {
+          "dp": "20",
+          "dp_id": 20,
+          "code": "switch_led",
+          "codes": [
+            "switch_led"
+          ],
+          "type": "Boolean",
+          "values": {},
+          "values_raw": "{}",
+          "in_status": true,
+          "in_functions": true,
+          "raw": [
+            {
+              "code": "switch_led",
+              "dp_id": 20,
+              "type": "Boolean",
+              "values": "{}"
+            },
+            {
+              "code": "switch_led",
+              "dp_id": 20,
+              "type": "Boolean",
+              "values": "{}"
+            }
+          ]
+        },
+        {
+          "dp": "21",
+          "dp_id": 21,
+          "code": "work_mode",
+          "codes": [
+            "work_mode"
+          ],
+          "type": "Enum",
+          "values": {
+            "range": [
+              "white",
+              "colour",
+              "scene",
+              "music"
+            ]
+          },
+          "values_raw": "{\"range\":[\"white\",\"colour\",\"scene\",\"music\"]}",
+          "in_status": true,
+          "in_functions": true,
+          "raw": [
+            {
+              "code": "work_mode",
+              "dp_id": 21,
+              "type": "Enum",
+              "values": "{\"range\":[\"white\",\"colour\",\"scene\",\"music\"]}"
+            },
+            {
+              "code": "work_mode",
+              "dp_id": 21,
+              "type": "Enum",
+              "values": "{\"range\":[\"white\",\"colour\",\"scene\",\"music\"]}"
+            }
+          ]
+        },
+        {
+          "dp": "22",
+          "dp_id": 22,
+          "code": "bright_value",
+          "codes": [
+            "bright_value"
+          ],
+          "type": "Integer",
+          "values": {
+            "min": 10,
+            "max": 1000,
+            "scale": 0,
+            "step": 1
+          },
+          "values_raw": "{\"min\":10,\"max\":1000,\"scale\":0,\"step\":1}",
+          "in_status": true,
+          "in_functions": true,
+          "raw": [
+            {
+              "code": "bright_value",
+              "dp_id": 22,
+              "type": "Integer",
+              "values": "{\"min\":10,\"max\":1000,\"scale\":0,\"step\":1}"
+            },
+            {
+              "code": "bright_value",
+              "dp_id": 22,
+              "type": "Integer",
+              "values": "{\"min\":10,\"max\":1000,\"scale\":0,\"step\":1}"
+            }
+          ]
+        },
+        {
+          "dp": "23",
+          "dp_id": 23,
+          "code": "temp_value",
+          "codes": [
+            "temp_value"
+          ],
+          "type": "Integer",
+          "values": {
+            "min": 0,
+            "max": 1000,
+            "scale": 0,
+            "step": 1
+          },
+          "values_raw": "{\"min\":0,\"max\":1000,\"scale\":0,\"step\":1}",
+          "in_status": true,
+          "in_functions": true,
+          "raw": [
+            {
+              "code": "temp_value",
+              "dp_id": 23,
+              "type": "Integer",
+              "values": "{\"min\":0,\"max\":1000,\"scale\":0,\"step\":1}"
+            },
+            {
+              "code": "temp_value",
+              "dp_id": 23,
+              "type": "Integer",
+              "values": "{\"min\":0,\"max\":1000,\"scale\":0,\"step\":1}"
+            }
+          ]
+        },
+        {
+          "dp": "24",
+          "dp_id": 24,
+          "code": "colour_data",
+          "codes": [
+            "colour_data"
+          ],
+          "type": "Json",
+          "values": {},
+          "values_raw": "{}",
+          "in_status": true,
+          "in_functions": true,
+          "raw": [
+            {
+              "code": "colour_data",
+              "dp_id": 24,
+              "type": "Json",
+              "values": "{}"
+            },
+            {
+              "code": "colour_data",
+              "dp_id": 24,
+              "type": "Json",
+              "values": "{}"
+            }
+          ]
+        },
+        {
+          "dp": "25",
+          "dp_id": 25,
+          "code": "scene_data",
+          "codes": [
+            "scene_data"
+          ],
+          "type": "Json",
+          "values": {},
+          "values_raw": "{}",
+          "in_status": true,
+          "in_functions": true,
+          "raw": [
+            {
+              "code": "scene_data",
+              "dp_id": 25,
+              "type": "Json",
+              "values": "{}"
+            },
+            {
+              "code": "scene_data",
+              "dp_id": 25,
+              "type": "Json",
+              "values": "{}"
+            }
+          ]
+        },
+        {
+          "dp": "26",
+          "dp_id": 26,
+          "code": "countdown_1",
+          "codes": [
+            "countdown_1"
+          ],
+          "type": "Integer",
+          "values": {
+            "min": 0,
+            "max": 86400,
+            "scale": 0,
+            "step": 1,
+            "unit": "s"
+          },
+          "values_raw": "{\"min\":0,\"max\":86400,\"scale\":0,\"step\":1,\"unit\":\"s\"}",
+          "in_status": true,
+          "in_functions": true,
+          "raw": [
+            {
+              "code": "countdown_1",
+              "dp_id": 26,
+              "type": "Integer",
+              "values": "{\"min\":0,\"max\":86400,\"scale\":0,\"step\":1,\"unit\":\"s\"}"
+            },
+            {
+              "code": "countdown_1",
+              "dp_id": 26,
+              "type": "Integer",
+              "values": "{\"min\":0,\"max\":86400,\"scale\":0,\"step\":1,\"unit\":\"s\"}"
+            }
+          ]
+        },
+        {
+          "dp": "28",
+          "dp_id": 28,
+          "code": "control_data",
+          "codes": [
+            "control_data"
+          ],
+          "type": "Json",
+          "values": {},
+          "values_raw": "{}",
+          "in_status": true,
+          "in_functions": false,
+          "raw": [
+            {
+              "code": "control_data",
+              "dp_id": 28,
+              "type": "Json",
+              "values": "{}"
+            }
+          ]
+        }
+      ],
+      "raw_schema": {
+        "20": {
+          "code": "switch_led",
+          "type": "Boolean",
+          "values": {},
+          "in_status": true,
+          "in_functions": true,
+          "codes": [
+            "switch_led"
+          ]
+        },
+        "21": {
+          "code": "work_mode",
+          "type": "Enum",
+          "values": {
+            "range": [
+              "white",
+              "colour",
+              "scene",
+              "music"
+            ]
+          },
+          "in_status": true,
+          "in_functions": true,
+          "codes": [
+            "work_mode"
+          ]
+        },
+        "22": {
+          "code": "bright_value",
+          "type": "Integer",
+          "values": {
+            "min": 10,
+            "max": 1000,
+            "scale": 0,
+            "step": 1
+          },
+          "in_status": true,
+          "in_functions": true,
+          "codes": [
+            "bright_value"
+          ]
+        },
+        "23": {
+          "code": "temp_value",
+          "type": "Integer",
+          "values": {
+            "min": 0,
+            "max": 1000,
+            "scale": 0,
+            "step": 1
+          },
+          "in_status": true,
+          "in_functions": true,
+          "codes": [
+            "temp_value"
+          ]
+        },
+        "24": {
+          "code": "colour_data",
+          "type": "Json",
+          "values": {},
+          "in_status": true,
+          "in_functions": true,
+          "codes": [
+            "colour_data"
+          ],
+          "raw_values": "{}"
+        },
+        "25": {
+          "code": "scene_data",
+          "type": "Json",
+          "values": {},
+          "in_status": true,
+          "in_functions": true,
+          "codes": [
+            "scene_data"
+          ],
+          "raw_values": "{}"
+        },
+        "26": {
+          "code": "countdown_1",
+          "type": "Integer",
+          "values": {
+            "min": 0,
+            "max": 86400,
+            "scale": 0,
+            "step": 1,
+            "unit": "s"
+          },
+          "in_status": true,
+          "in_functions": true,
+          "codes": [
+            "countdown_1"
+          ]
+        },
+        "28": {
+          "code": "control_data",
+          "type": "Json",
+          "values": {},
+          "in_status": true,
+          "in_functions": false,
+          "codes": [
+            "control_data"
+          ],
+          "raw_values": "{}"
+        }
+      },
+      "errors": [],
+      "raw_device": {
+        "id": "bf0011223344aabbccddeeff",
+        "name": "Лампа в гостиной",
+        "local_key": "a1b2c3d4e5f60718293a4b5c6d7e8f90",
+        "ip": "192.168.1.45",
+        "mac": "a4:c1:38:11:22:33",
+        "uuid": "uuid-lamp-demo-0001",
+        "sn": "SNLAMP0001",
+        "online": true,
+        "product_id": "p_bulb_w1",
+        "product_name": "Smart Bulb W1",
+        "category": "dj",
+        "version": "3.4",
+        "last_ip": "192.168.1.44",
+        "uid": "eu1234567890demo",
+        "sub": false,
+        "model": "W1",
+        "icon": "",
+        "biz_type": 0,
+        "active_time": 1766900000,
+        "update_time": 1767000000
+      },
+      "fetched_at": "2026-12-29T05:10:00Z"
+    },
+    {
+      "id": "bf00aabbccdd112233445566",
+      "name": "Розетка на кухне",
+      "local_key": "0f1e2d3c4b5a69788796a5b4c3d2e1f0",
+      "mac": "a4:c1:38:44:55:66",
+      "uuid": "uuid-plug-demo-0002",
+      "sn": "SNPLUG0002",
+      "category": "cz",
+      "product_name": "Smart Plug P1",
+      "product_id": "p_plug_p1",
+      "biz_type": "0",
+      "model": "P1",
+      "sub": false,
+      "icon": "",
+      "version": "3.3",
+      "last_ip": "192.168.1.61",
+      "ip": "192.168.1.60",
+      "node_id": "",
+      "gateway_id": "",
+      "uid": "eu1234567890demo",
+      "online_cloud": false,
+      "cloud_status": {
+        "success": true,
+        "result": [
+          {
+            "code": "switch_1",
+            "value": false
+          },
+          {
+            "code": "countdown_1",
+            "value": 0
+          },
+          {
+            "code": "cur_power",
+            "value": 0
+          },
+          {
+            "code": "cur_voltage",
+            "value": 2301
+          },
+          {
+            "code": "cur_current",
+            "value": 0
+          }
+        ],
+        "t": 1767000000
+      },
+      "cloud_dps": {
+        "switch_1": false,
+        "countdown_1": 0,
+        "cur_power": 0,
+        "cur_voltage": 2301,
+        "cur_current": 0
+      },
+      "functions": {
+        "success": true,
+        "result": {
+          "functions": [
+            {
+              "code": "switch_1",
+              "dp_id": 1,
+              "type": "Boolean",
+              "values": "{}"
+            },
+            {
+              "code": "countdown_1",
+              "dp_id": 9,
+              "type": "Integer",
+              "values": "{\"min\":0,\"max\":86400,\"scale\":0,\"step\":1,\"unit\":\"s\"}"
+            }
+          ]
+        }
+      },
+      "properties": {
+        "success": true,
+        "result": {
+          "category": "cz",
+          "functions": [
+            {
+              "code": "switch_1",
+              "dp_id": 1,
+              "type": "Boolean",
+              "values": "{}"
+            },
+            {
+              "code": "countdown_1",
+              "dp_id": 9,
+              "type": "Integer",
+              "values": "{\"min\":0,\"max\":86400,\"scale\":0,\"step\":1,\"unit\":\"s\"}"
+            }
+          ],
+          "status": [
+            {
+              "code": "switch_1",
+              "dp_id": 1,
+              "type": "Boolean",
+              "values": "{}"
+            },
+            {
+              "code": "countdown_1",
+              "dp_id": 9,
+              "type": "Integer",
+              "values": "{\"min\":0,\"max\":86400,\"scale\":0,\"step\":1,\"unit\":\"s\"}"
+            },
+            {
+              "code": "cur_power",
+              "dp_id": 19,
+              "type": "Integer",
+              "values": "{\"min\":0,\"max\":50000,\"scale\":1,\"step\":1,\"unit\":\"W\"}"
+            },
+            {
+              "code": "cur_voltage",
+              "dp_id": 20,
+              "type": "Integer",
+              "values": "{\"min\":0,\"max\":5000,\"scale\":1,\"step\":1,\"unit\":\"V\"}"
+            },
+            {
+              "code": "cur_current",
+              "dp_id": 18,
+              "type": "Integer",
+              "values": "{\"min\":0,\"max\":30000,\"scale\":0,\"step\":1,\"unit\":\"mA\"}"
+            }
+          ]
+        }
+      },
+      "spec": {
+        "success": true,
+        "result": {
+          "category": "cz",
+          "functions": [
+            {
+              "code": "switch_1",
+              "dp_id": 1,
+              "type": "Boolean",
+              "values": "{}"
+            },
+            {
+              "code": "countdown_1",
+              "dp_id": 9,
+              "type": "Integer",
+              "values": "{\"min\":0,\"max\":86400,\"scale\":0,\"step\":1,\"unit\":\"s\"}"
+            }
+          ],
+          "status": [
+            {
+              "code": "switch_1",
+              "dp_id": 1,
+              "type": "Boolean",
+              "values": "{}"
+            },
+            {
+              "code": "countdown_1",
+              "dp_id": 9,
+              "type": "Integer",
+              "values": "{\"min\":0,\"max\":86400,\"scale\":0,\"step\":1,\"unit\":\"s\"}"
+            },
+            {
+              "code": "cur_power",
+              "dp_id": 19,
+              "type": "Integer",
+              "values": "{\"min\":0,\"max\":50000,\"scale\":1,\"step\":1,\"unit\":\"W\"}"
+            },
+            {
+              "code": "cur_voltage",
+              "dp_id": 20,
+              "type": "Integer",
+              "values": "{\"min\":0,\"max\":5000,\"scale\":1,\"step\":1,\"unit\":\"V\"}"
+            },
+            {
+              "code": "cur_current",
+              "dp_id": 18,
+              "type": "Integer",
+              "values": "{\"min\":0,\"max\":30000,\"scale\":0,\"step\":1,\"unit\":\"mA\"}"
+            }
+          ]
+        },
+        "t": 1767000000
+      },
+      "schema": [
+        {
+          "dp": "1",
+          "dp_id": 1,
+          "code": "switch_1",
+          "codes": [
+            "switch_1"
+          ],
+          "type": "Boolean",
+          "values": {},
+          "values_raw": "{}",
+          "in_status": true,
+          "in_functions": true,
+          "raw": [
+            {
+              "code": "switch_1",
+              "dp_id": 1,
+              "type": "Boolean",
+              "values": "{}"
+            },
+            {
+              "code": "switch_1",
+              "dp_id": 1,
+              "type": "Boolean",
+              "values": "{}"
+            }
+          ]
+        },
+        {
+          "dp": "9",
+          "dp_id": 9,
+          "code": "countdown_1",
+          "codes": [
+            "countdown_1"
+          ],
+          "type": "Integer",
+          "values": {
+            "min": 0,
+            "max": 86400,
+            "scale": 0,
+            "step": 1,
+            "unit": "s"
+          },
+          "values_raw": "{\"min\":0,\"max\":86400,\"scale\":0,\"step\":1,\"unit\":\"s\"}",
+          "in_status": true,
+          "in_functions": true,
+          "raw": [
+            {
+              "code": "countdown_1",
+              "dp_id": 9,
+              "type": "Integer",
+              "values": "{\"min\":0,\"max\":86400,\"scale\":0,\"step\":1,\"unit\":\"s\"}"
+            },
+            {
+              "code": "countdown_1",
+              "dp_id": 9,
+              "type": "Integer",
+              "values": "{\"min\":0,\"max\":86400,\"scale\":0,\"step\":1,\"unit\":\"s\"}"
+            }
+          ]
+        },
+        {
+          "dp": "18",
+          "dp_id": 18,
+          "code": "cur_current",
+          "codes": [
+            "cur_current"
+          ],
+          "type": "Integer",
+          "values": {
+            "min": 0,
+            "max": 30000,
+            "scale": 0,
+            "step": 1,
+            "unit": "mA"
+          },
+          "values_raw": "{\"min\":0,\"max\":30000,\"scale\":0,\"step\":1,\"unit\":\"mA\"}",
+          "in_status": true,
+          "in_functions": false,
+          "raw": [
+            {
+              "code": "cur_current",
+              "dp_id": 18,
+              "type": "Integer",
+              "values": "{\"min\":0,\"max\":30000,\"scale\":0,\"step\":1,\"unit\":\"mA\"}"
+            }
+          ]
+        },
+        {
+          "dp": "19",
+          "dp_id": 19,
+          "code": "cur_power",
+          "codes": [
+            "cur_power"
+          ],
+          "type": "Integer",
+          "values": {
+            "min": 0,
+            "max": 50000,
+            "scale": 1,
+            "step": 1,
+            "unit": "W"
+          },
+          "values_raw": "{\"min\":0,\"max\":50000,\"scale\":1,\"step\":1,\"unit\":\"W\"}",
+          "in_status": true,
+          "in_functions": false,
+          "raw": [
+            {
+              "code": "cur_power",
+              "dp_id": 19,
+              "type": "Integer",
+              "values": "{\"min\":0,\"max\":50000,\"scale\":1,\"step\":1,\"unit\":\"W\"}"
+            }
+          ]
+        },
+        {
+          "dp": "20",
+          "dp_id": 20,
+          "code": "cur_voltage",
+          "codes": [
+            "cur_voltage"
+          ],
+          "type": "Integer",
+          "values": {
+            "min": 0,
+            "max": 5000,
+            "scale": 1,
+            "step": 1,
+            "unit": "V"
+          },
+          "values_raw": "{\"min\":0,\"max\":5000,\"scale\":1,\"step\":1,\"unit\":\"V\"}",
+          "in_status": true,
+          "in_functions": false,
+          "raw": [
+            {
+              "code": "cur_voltage",
+              "dp_id": 20,
+              "type": "Integer",
+              "values": "{\"min\":0,\"max\":5000,\"scale\":1,\"step\":1,\"unit\":\"V\"}"
+            }
+          ]
+        }
+      ],
+      "raw_schema": {
+        "1": {
+          "code": "switch_1",
+          "type": "Boolean",
+          "values": {},
+          "in_status": true,
+          "in_functions": true,
+          "codes": [
+            "switch_1"
+          ]
+        },
+        "9": {
+          "code": "countdown_1",
+          "type": "Integer",
+          "values": {
+            "min": 0,
+            "max": 86400,
+            "scale": 0,
+            "step": 1,
+            "unit": "s"
+          },
+          "in_status": true,
+          "in_functions": true,
+          "codes": [
+            "countdown_1"
+          ]
+        },
+        "19": {
+          "code": "cur_power",
+          "type": "Integer",
+          "values": {
+            "min": 0,
+            "max": 50000,
+            "scale": 1,
+            "step": 1,
+            "unit": "W"
+          },
+          "in_status": true,
+          "in_functions": false,
+          "codes": [
+            "cur_power"
+          ]
+        },
+        "20": {
+          "code": "cur_voltage",
+          "type": "Integer",
+          "values": {
+            "min": 0,
+            "max": 5000,
+            "scale": 1,
+            "step": 1,
+            "unit": "V"
+          },
+          "in_status": true,
+          "in_functions": false,
+          "codes": [
+            "cur_voltage"
+          ]
+        },
+        "18": {
+          "code": "cur_current",
+          "type": "Integer",
+          "values": {
+            "min": 0,
+            "max": 30000,
+            "scale": 0,
+            "step": 1,
+            "unit": "mA"
+          },
+          "in_status": true,
+          "in_functions": false,
+          "codes": [
+            "cur_current"
+          ]
+        }
+      },
+      "errors": [],
+      "raw_device": {
+        "id": "bf00aabbccdd112233445566",
+        "name": "Розетка на кухне",
+        "local_key": "0f1e2d3c4b5a69788796a5b4c3d2e1f0",
+        "ip": "192.168.1.60",
+        "mac": "a4:c1:38:44:55:66",
+        "uuid": "uuid-plug-demo-0002",
+        "sn": "SNPLUG0002",
+        "online": false,
+        "product_id": "p_plug_p1",
+        "product_name": "Smart Plug P1",
+        "category": "cz",
+        "version": "3.3",
+        "last_ip": "192.168.1.61",
+        "uid": "eu1234567890demo",
+        "sub": false,
+        "model": "P1",
+        "icon": "",
+        "biz_type": 0,
+        "active_time": 1766900000,
+        "update_time": 1767000000
+      },
+      "fetched_at": "2026-12-29T05:10:00Z"
+    },
+    {
+      "id": "bf00ffeeddccbbaa99887766",
+      "name": "Шторы в спальне",
+      "local_key": "11223344556677889900aabbccddeeff",
+      "mac": "a4:c1:38:77:88:99",
+      "uuid": "uuid-curtain-demo-0003",
+      "sn": "SNCURT0003",
+      "category": "ms",
+      "product_name": "Curtain Motor C1",
+      "product_id": "p_curtain_c1",
+      "biz_type": "0",
+      "model": "C1",
+      "sub": false,
+      "icon": "",
+      "version": "3.3",
+      "last_ip": "",
+      "ip": "192.168.1.72",
+      "node_id": "",
+      "gateway_id": "",
+      "uid": "eu1234567890demo",
+      "online_cloud": true,
+      "cloud_status": {
+        "success": true,
+        "result": [
+          {
+            "code": "control",
+            "value": "stop"
+          },
+          {
+            "code": "percent_control",
+            "value": 30
+          },
+          {
+            "code": "percent_state",
+            "value": 30
+          },
+          {
+            "code": "work_state",
+            "value": "stop"
+          },
+          {
+            "code": "battery_percentage",
+            "value": 86
+          }
+        ],
+        "t": 1767000000
+      },
+      "cloud_dps": {
+        "control": "stop",
+        "percent_control": 30,
+        "percent_state": 30,
+        "work_state": "stop",
+        "battery_percentage": 86
+      },
+      "functions": {
+        "success": true,
+        "result": {
+          "functions": [
+            {
+              "code": "control",
+              "dp_id": 1,
+              "type": "Enum",
+              "values": "{\"range\":[\"open\",\"stop\",\"close\"]}"
+            },
+            {
+              "code": "percent_control",
+              "dp_id": 2,
+              "type": "Integer",
+              "values": "{\"min\":0,\"max\":100,\"scale\":0,\"step\":1,\"unit\":\"%\"}"
+            }
+          ]
+        }
+      },
+      "properties": {
+        "success": true,
+        "result": {
+          "category": "ms",
+          "functions": [
+            {
+              "code": "control",
+              "dp_id": 1,
+              "type": "Enum",
+              "values": "{\"range\":[\"open\",\"stop\",\"close\"]}"
+            },
+            {
+              "code": "percent_control",
+              "dp_id": 2,
+              "type": "Integer",
+              "values": "{\"min\":0,\"max\":100,\"scale\":0,\"step\":1,\"unit\":\"%\"}"
+            }
+          ],
+          "status": [
+            {
+              "code": "control",
+              "dp_id": 1,
+              "type": "Enum",
+              "values": "{\"range\":[\"open\",\"stop\",\"close\"]}"
+            },
+            {
+              "code": "percent_control",
+              "dp_id": 2,
+              "type": "Integer",
+              "values": "{\"min\":0,\"max\":100,\"scale\":0,\"step\":1,\"unit\":\"%\"}"
+            },
+            {
+              "code": "percent_state",
+              "dp_id": 3,
+              "type": "Integer",
+              "values": "{\"min\":0,\"max\":100,\"scale\":0,\"step\":1,\"unit\":\"%\"}"
+            },
+            {
+              "code": "work_state",
+              "dp_id": 5,
+              "type": "Enum",
+              "values": "{\"range\":[\"opening\",\"closing\",\"stop\"]}"
+            },
+            {
+              "code": "battery_percentage",
+              "dp_id": 13,
+              "type": "Integer",
+              "values": "{\"min\":0,\"max\":100,\"scale\":0,\"step\":1,\"unit\":\"%\"}"
+            }
+          ]
+        }
+      },
+      "spec": {
+        "success": true,
+        "result": {
+          "category": "ms",
+          "functions": [
+            {
+              "code": "control",
+              "dp_id": 1,
+              "type": "Enum",
+              "values": "{\"range\":[\"open\",\"stop\",\"close\"]}"
+            },
+            {
+              "code": "percent_control",
+              "dp_id": 2,
+              "type": "Integer",
+              "values": "{\"min\":0,\"max\":100,\"scale\":0,\"step\":1,\"unit\":\"%\"}"
+            }
+          ],
+          "status": [
+            {
+              "code": "control",
+              "dp_id": 1,
+              "type": "Enum",
+              "values": "{\"range\":[\"open\",\"stop\",\"close\"]}"
+            },
+            {
+              "code": "percent_control",
+              "dp_id": 2,
+              "type": "Integer",
+              "values": "{\"min\":0,\"max\":100,\"scale\":0,\"step\":1,\"unit\":\"%\"}"
+            },
+            {
+              "code": "percent_state",
+              "dp_id": 3,
+              "type": "Integer",
+              "values": "{\"min\":0,\"max\":100,\"scale\":0,\"step\":1,\"unit\":\"%\"}"
+            },
+            {
+              "code": "work_state",
+              "dp_id": 5,
+              "type": "Enum",
+              "values": "{\"range\":[\"opening\",\"closing\",\"stop\"]}"
+            },
+            {
+              "code": "battery_percentage",
+              "dp_id": 13,
+              "type": "Integer",
+              "values": "{\"min\":0,\"max\":100,\"scale\":0,\"step\":1,\"unit\":\"%\"}"
+            }
+          ]
+        },
+        "t": 1767000000
+      },
+      "schema": [
+        {
+          "dp": "1",
+          "dp_id": 1,
+          "code": "control",
+          "codes": [
+            "control"
+          ],
+          "type": "Enum",
+          "values": {
+            "range": [
+              "open",
+              "stop",
+              "close"
+            ]
+          },
+          "values_raw": "{\"range\":[\"open\",\"stop\",\"close\"]}",
+          "in_status": true,
+          "in_functions": true,
+          "raw": [
+            {
+              "code": "control",
+              "dp_id": 1,
+              "type": "Enum",
+              "values": "{\"range\":[\"open\",\"stop\",\"close\"]}"
+            },
+            {
+              "code": "control",
+              "dp_id": 1,
+              "type": "Enum",
+              "values": "{\"range\":[\"open\",\"stop\",\"close\"]}"
+            }
+          ]
+        },
+        {
+          "dp": "2",
+          "dp_id": 2,
+          "code": "percent_control",
+          "codes": [
+            "percent_control"
+          ],
+          "type": "Integer",
+          "values": {
+            "min": 0,
+            "max": 100,
+            "scale": 0,
+            "step": 1,
+            "unit": "%"
+          },
+          "values_raw": "{\"min\":0,\"max\":100,\"scale\":0,\"step\":1,\"unit\":\"%\"}",
+          "in_status": true,
+          "in_functions": true,
+          "raw": [
+            {
+              "code": "percent_control",
+              "dp_id": 2,
+              "type": "Integer",
+              "values": "{\"min\":0,\"max\":100,\"scale\":0,\"step\":1,\"unit\":\"%\"}"
+            },
+            {
+              "code": "percent_control",
+              "dp_id": 2,
+              "type": "Integer",
+              "values": "{\"min\":0,\"max\":100,\"scale\":0,\"step\":1,\"unit\":\"%\"}"
+            }
+          ]
+        },
+        {
+          "dp": "3",
+          "dp_id": 3,
+          "code": "percent_state",
+          "codes": [
+            "percent_state"
+          ],
+          "type": "Integer",
+          "values": {
+            "min": 0,
+            "max": 100,
+            "scale": 0,
+            "step": 1,
+            "unit": "%"
+          },
+          "values_raw": "{\"min\":0,\"max\":100,\"scale\":0,\"step\":1,\"unit\":\"%\"}",
+          "in_status": true,
+          "in_functions": false,
+          "raw": [
+            {
+              "code": "percent_state",
+              "dp_id": 3,
+              "type": "Integer",
+              "values": "{\"min\":0,\"max\":100,\"scale\":0,\"step\":1,\"unit\":\"%\"}"
+            }
+          ]
+        },
+        {
+          "dp": "5",
+          "dp_id": 5,
+          "code": "work_state",
+          "codes": [
+            "work_state"
+          ],
+          "type": "Enum",
+          "values": {
+            "range": [
+              "opening",
+              "closing",
+              "stop"
+            ]
+          },
+          "values_raw": "{\"range\":[\"opening\",\"closing\",\"stop\"]}",
+          "in_status": true,
+          "in_functions": false,
+          "raw": [
+            {
+              "code": "work_state",
+              "dp_id": 5,
+              "type": "Enum",
+              "values": "{\"range\":[\"opening\",\"closing\",\"stop\"]}"
+            }
+          ]
+        },
+        {
+          "dp": "13",
+          "dp_id": 13,
+          "code": "battery_percentage",
+          "codes": [
+            "battery_percentage"
+          ],
+          "type": "Integer",
+          "values": {
+            "min": 0,
+            "max": 100,
+            "scale": 0,
+            "step": 1,
+            "unit": "%"
+          },
+          "values_raw": "{\"min\":0,\"max\":100,\"scale\":0,\"step\":1,\"unit\":\"%\"}",
+          "in_status": true,
+          "in_functions": false,
+          "raw": [
+            {
+              "code": "battery_percentage",
+              "dp_id": 13,
+              "type": "Integer",
+              "values": "{\"min\":0,\"max\":100,\"scale\":0,\"step\":1,\"unit\":\"%\"}"
+            }
+          ]
+        }
+      ],
+      "raw_schema": {
+        "1": {
+          "code": "control",
+          "type": "Enum",
+          "values": {
+            "range": [
+              "open",
+              "stop",
+              "close"
+            ]
+          },
+          "in_status": true,
+          "in_functions": true,
+          "codes": [
+            "control"
+          ]
+        },
+        "2": {
+          "code": "percent_control",
+          "type": "Integer",
+          "values": {
+            "min": 0,
+            "max": 100,
+            "scale": 0,
+            "step": 1,
+            "unit": "%"
+          },
+          "in_status": true,
+          "in_functions": true,
+          "codes": [
+            "percent_control"
+          ]
+        },
+        "3": {
+          "code": "percent_state",
+          "type": "Integer",
+          "values": {
+            "min": 0,
+            "max": 100,
+            "scale": 0,
+            "step": 1,
+            "unit": "%"
+          },
+          "in_status": true,
+          "in_functions": false,
+          "codes": [
+            "percent_state"
+          ]
+        },
+        "5": {
+          "code": "work_state",
+          "type": "Enum",
+          "values": {
+            "range": [
+              "opening",
+              "closing",
+              "stop"
+            ]
+          },
+          "in_status": true,
+          "in_functions": false,
+          "codes": [
+            "work_state"
+          ]
+        },
+        "13": {
+          "code": "battery_percentage",
+          "type": "Integer",
+          "values": {
+            "min": 0,
+            "max": 100,
+            "scale": 0,
+            "step": 1,
+            "unit": "%"
+          },
+          "in_status": true,
+          "in_functions": false,
+          "codes": [
+            "battery_percentage"
+          ]
+        }
+      },
+      "errors": [],
+      "raw_device": {
+        "id": "bf00ffeeddccbbaa99887766",
+        "name": "Шторы в спальне",
+        "local_key": "11223344556677889900aabbccddeeff",
+        "ip": "192.168.1.72",
+        "mac": "a4:c1:38:77:88:99",
+        "uuid": "uuid-curtain-demo-0003",
+        "sn": "SNCURT0003",
+        "online": true,
+        "product_id": "p_curtain_c1",
+        "product_name": "Curtain Motor C1",
+        "category": "ms",
+        "version": "3.3",
+        "last_ip": "",
+        "uid": "eu1234567890demo",
+        "sub": false,
+        "model": "C1",
+        "icon": "",
+        "biz_type": 0,
+        "active_time": 1766900000,
+        "update_time": 1767000000
+      },
+      "fetched_at": "2026-12-29T05:10:00Z"
+    },
+    {
+      "id": "bf00zigbeegw00000001",
+      "name": "TW-ZBGW",
+      "local_key": "aabbccddeeff00112233445566778899",
+      "mac": "a4:c1:38:11:22:01",
+      "uuid": "uuid-zbgw-demo",
+      "sn": "SNZBG0001",
+      "category": "wg2",
+      "product_name": "Zigbee Gateway",
+      "product_id": "p_zb_gw",
+      "biz_type": "0",
+      "model": "TW-ZBGW",
+      "sub": false,
+      "icon": "",
+      "version": "3.3",
+      "last_ip": "192.168.1.50",
+      "ip": "192.168.1.50",
+      "node_id": "",
+      "gateway_id": "",
+      "uid": "eu1234567890demo",
+      "online_cloud": true,
+      "cloud_status": null,
+      "cloud_dps": {},
+      "functions": null,
+      "properties": null,
+      "spec": null,
+      "schema": [],
+      "raw_schema": {},
+      "errors": [],
+      "raw_device": null,
+      "fetched_at": "2026-12-29T05:10:00Z"
+    },
+    {
+      "id": "bf00zigbeemeter0001",
+      "name": "Zigbee Ultrasonic Water Meter",
+      "local_key": "",
+      "mac": "a4:c1:38:3c:18:fd",
+      "uuid": "uuid-zbmeter-demo",
+      "sn": "SNZBM0002",
+      "category": "ws",
+      "product_name": "Ultrasonic Water Meter",
+      "product_id": "ajlu4cud",
+      "biz_type": "0",
+      "model": "TS0601",
+      "sub": true,
+      "icon": "",
+      "version": "",
+      "last_ip": "",
+      "ip": "",
+      "node_id": "a4c1383c18fd6d77",
+      "gateway_id": "bf00zigbeegw00000001",
+      "uid": "eu1234567890demo",
+      "online_cloud": true,
+      "cloud_status": null,
+      "cloud_dps": {
+        "water_use_data": 1250,
+        "report_period_set": 60,
+        "fault": false
+      },
+      "functions": null,
+      "properties": null,
+      "spec": null,
+      "schema": [
+        {
+          "dp": "1",
+          "dp_id": 1,
+          "code": "water_use_data",
+          "codes": [
+            "water_use_data"
+          ],
+          "type": "Integer",
+          "values": {
+            "min": 0,
+            "max": 100000,
+            "scale": 2,
+            "step": 1,
+            "unit": "L"
+          },
+          "values_raw": null,
+          "in_status": true,
+          "in_functions": false,
+          "raw": []
+        },
+        {
+          "dp": "4",
+          "dp_id": 4,
+          "code": "report_period_set",
+          "codes": [
+            "report_period_set"
+          ],
+          "type": "Integer",
+          "values": {
+            "min": 1,
+            "max": 1440,
+            "scale": 0,
+            "step": 1
+          },
+          "values_raw": null,
+          "in_status": true,
+          "in_functions": true,
+          "raw": []
+        },
+        {
+          "dp": "5",
+          "dp_id": 5,
+          "code": "fault",
+          "codes": [
+            "fault"
+          ],
+          "type": "Boolean",
+          "values": {},
+          "values_raw": null,
+          "in_status": true,
+          "in_functions": false,
+          "raw": []
+        }
+      ],
+      "raw_schema": {},
+      "errors": [],
+      "raw_device": null,
+      "fetched_at": "2026-12-29T05:10:00Z"
+    },
+    {
+      "id": "bf00irremote00000001",
+      "name": "Smart IR",
+      "local_key": "11223344556677889900aabbccddeeff",
+      "mac": "a4:c1:38:11:22:02",
+      "uuid": "uuid-irgw-demo",
+      "sn": "SNIRG0001",
+      "category": "wnkyq",
+      "product_name": "IR Control 2023",
+      "product_id": "p_ir_remote",
+      "biz_type": "0",
+      "model": "IR-01",
+      "sub": false,
+      "icon": "",
+      "version": "3.3",
+      "last_ip": "192.168.1.60",
+      "ip": "192.168.1.60",
+      "node_id": "",
+      "gateway_id": "",
+      "uid": "eu1234567890demo",
+      "online_cloud": true,
+      "cloud_status": null,
+      "cloud_dps": {},
+      "functions": null,
+      "properties": null,
+      "spec": null,
+      "schema": [],
+      "raw_schema": {},
+      "errors": [],
+      "raw_device": null,
+      "fetched_at": "2026-12-29T05:10:00Z"
+    },
+    {
+      "id": "bf00irdaikin000000001",
+      "name": "Кондиционер Daikin",
+      "local_key": "CJ(o*(LP&*/$>-B1",
+      "mac": "",
+      "uuid": "uuid-irdaikin-demo",
+      "sn": "SNIRAC0002",
+      "category": "infrared_ac",
+      "product_name": "空调",
+      "product_id": "1mj0eg",
+      "biz_type": "0",
+      "model": "TS0601",
+      "sub": true,
+      "icon": "",
+      "version": "",
+      "last_ip": "",
+      "ip": "",
+      "node_id": "9ca60f275e82ee5a",
+      "gateway_id": "bf00irremote00000001",
+      "uid": "eu1234567890demo",
+      "online_cloud": true,
+      "cloud_status": null,
+      "cloud_dps": {
+        "power": "on",
+        "temp_set": 24,
+        "fan_speed": "auto",
+        "swing": false,
+        "temp_current": 25
+      },
+      "functions": null,
+      "properties": null,
+      "spec": null,
+      "schema": [
+        {
+          "dp": "1",
+          "dp_id": 1,
+          "code": "power",
+          "codes": [
+            "power"
+          ],
+          "type": "Enum",
+          "values": {
+            "range": [
+              "on",
+              "off"
+            ]
+          },
+          "values_raw": null,
+          "in_status": true,
+          "in_functions": true,
+          "raw": []
+        },
+        {
+          "dp": "2",
+          "dp_id": 2,
+          "code": "temp_set",
+          "codes": [
+            "temp_set"
+          ],
+          "type": "Integer",
+          "values": {
+            "min": 16,
+            "max": 30,
+            "scale": 0,
+            "step": 1,
+            "unit": "C"
+          },
+          "values_raw": null,
+          "in_status": true,
+          "in_functions": true,
+          "raw": []
+        },
+        {
+          "dp": "3",
+          "dp_id": 3,
+          "code": "fan_speed",
+          "codes": [
+            "fan_speed"
+          ],
+          "type": "Enum",
+          "values": {
+            "range": [
+              "auto",
+              "low",
+              "middle",
+              "high"
+            ]
+          },
+          "values_raw": null,
+          "in_status": true,
+          "in_functions": true,
+          "raw": []
+        },
+        {
+          "dp": "4",
+          "dp_id": 4,
+          "code": "swing",
+          "codes": [
+            "swing"
+          ],
+          "type": "Boolean",
+          "values": {},
+          "values_raw": null,
+          "in_status": true,
+          "in_functions": true,
+          "raw": []
+        },
+        {
+          "dp": "5",
+          "dp_id": 5,
+          "code": "temp_current",
+          "codes": [
+            "temp_current"
+          ],
+          "type": "Integer",
+          "values": {
+            "min": 0,
+            "max": 50,
+            "scale": 0,
+            "step": 1,
+            "unit": "C"
+          },
+          "values_raw": null,
+          "in_status": true,
+          "in_functions": false,
+          "raw": []
+        }
+      ],
+      "raw_schema": {},
+      "errors": [],
+      "raw_device": null,
+      "fetched_at": "2026-12-29T05:10:00Z"
+    }
+  ],
+  "overrides": {
+    "192.168.1.45": {
+      "address": "192.168.1.45",
+      "version": "",
+      "timeout": 2.5,
+      "retries": 1,
+      "port": 6668,
+      "preserve_spaces": false
+    },
+    "192.168.1.60": {
+      "address": "192.168.1.60",
+      "version": "",
+      "timeout": 2.5,
+      "retries": 1,
+      "port": 6668,
+      "preserve_spaces": false
+    },
+    "192.168.1.72": {
+      "address": "192.168.1.72",
+      "version": "",
+      "timeout": 2.5,
+      "retries": 1,
+      "port": 6668,
+      "preserve_spaces": false
+    },
+    "bf00zigbeegw00000001": {
+      "address": "192.168.1.50",
+      "version": "3.3",
+      "timeout": 2.5,
+      "retries": 1,
+      "port": 6668,
+      "preserve_spaces": false
+    },
+    "bf00zigbeemeter0001": {
+      "address": "",
+      "version": "",
+      "timeout": 2.5,
+      "retries": 1,
+      "port": 6668,
+      "preserve_spaces": false
+    },
+    "bf00irremote00000001": {
+      "address": "192.168.1.60",
+      "version": "3.3",
+      "timeout": 2.5,
+      "retries": 1,
+      "port": 6668,
+      "preserve_spaces": false
+    },
+    "bf00irdaikin000000001": {
+      "address": "",
+      "version": "",
+      "timeout": 2.5,
+      "retries": 1,
+      "port": 6668,
+      "preserve_spaces": false
+    }
+  },
+  "local_snapshots": {
+    "bf0011223344aabbccddeeff": {
+      "ok": true,
+      "at": "2026-12-29 09:12:44",
+      "address": "192.168.1.45",
+      "version": 3.4,
+      "dev_type": "default",
+      "dps": {
+        "20": true,
+        "21": "white",
+        "22": 720,
+        "23": 420,
+        "24": {
+          "h": 0,
+          "s": 0,
+          "v": 100
+        },
+        "26": 0
+      },
+      "error": null,
+      "duration_ms": 412
+    },
+    "bf00aabbccdd112233445566": {
+      "ok": false,
+      "at": "2026-12-29 09:12:44",
+      "address": "192.168.1.60",
+      "version": 3.3,
+      "dev_type": "default",
+      "dps": {},
+      "error": "Устройство недоступно в локальной сети (Err 905)",
+      "duration_ms": 2510
+    },
+    "bf00ffeeddccbbaa99887766": {
+      "ok": true,
+      "at": "2026-12-29 09:12:44",
+      "address": "192.168.1.72",
+      "version": 3.3,
+      "dev_type": "default",
+      "dps": {
+        "1": "stop",
+        "2": 30,
+        "3": 30,
+        "5": "stop",
+        "13": 86
+      },
+      "error": null,
+      "duration_ms": 412
+    },
+    "bf00zigbeegw00000001": {
+      "ok": true,
+      "at": "2026-12-29 09:12:00",
+      "address": "192.168.1.50",
+      "version": 3.3,
+      "dev_type": "default",
+      "dps": {},
+      "error": null,
+      "duration_ms": 35
+    },
+    "bf00zigbeemeter0001": {
+      "ok": true,
+      "at": "2026-12-29 09:12:05",
+      "address": "192.168.1.50",
+      "version": 3.3,
+      "dev_type": "zigbee",
+      "dps": {
+        "1": 1250,
+        "4": 60,
+        "5": false,
+        "99": 42
+      },
+      "error": null,
+      "duration_ms": 48
+    },
+    "bf00irremote00000001": {
+      "ok": true,
+      "at": "2026-12-29 09:12:10",
+      "address": "192.168.1.60",
+      "version": 3.3,
+      "dev_type": "default",
+      "dps": {},
+      "error": null,
+      "duration_ms": 30
+    },
+    "bf00irdaikin000000001": {
+      "ok": true,
+      "at": "2026-12-29 09:12:14",
+      "address": "192.168.1.60",
+      "version": 3.3,
+      "dev_type": "ir_rf",
+      "dps": {
+        "1": "on",
+        "2": 24,
+        "3": "auto",
+        "4": false,
+        "5": 25
+      },
+      "error": null,
+      "duration_ms": 52
+    }
+  }
+}

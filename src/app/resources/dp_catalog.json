@@ -1,0 +1,820 @@
+{
+ "codes": {
+  "switch": {
+   "ru": "Выключатель",
+   "en": "Switch"
+  },
+  "switch_1": {
+   "ru": "Выключатель 1",
+   "en": "Switch 1"
+  },
+  "switch_2": {
+   "ru": "Выключатель 2",
+   "en": "Switch 2"
+  },
+  "switch_3": {
+   "ru": "Выключатель 3",
+   "en": "Switch 3"
+  },
+  "switch_4": {
+   "ru": "Выключатель 4",
+   "en": "Switch 4"
+  },
+  "switch_5": {
+   "ru": "Выключатель 5",
+   "en": "Switch 5"
+  },
+  "switch_6": {
+   "ru": "Выключатель 6",
+   "en": "Switch 6"
+  },
+  "switch_led": {
+   "ru": "Свет",
+   "en": "Light switch"
+  },
+  "switch_led_1": {
+   "ru": "Свет 1",
+   "en": "Light 1"
+  },
+  "switch_led_2": {
+   "ru": "Свет 2",
+   "en": "Light 2"
+  },
+  "switch_backlight": {
+   "ru": "Подсветка кнопки",
+   "en": "Button backlight"
+  },
+  "work_mode": {
+   "ru": "Рабочий режим",
+   "en": "Work mode"
+  },
+  "mode": {
+   "ru": "Режим",
+   "en": "Mode"
+  },
+  "scene_mode": {
+   "ru": "Режим сцены",
+   "en": "Scene mode"
+  },
+  "bright_value": {
+   "ru": "Яркость",
+   "en": "Brightness"
+  },
+  "bright_value_1": {
+   "ru": "Яркость 1",
+   "en": "Brightness 1"
+  },
+  "bright_value_2": {
+   "ru": "Яркость 2",
+   "en": "Brightness 2"
+  },
+  "bright_value_v2": {
+   "ru": "Яркость",
+   "en": "Brightness"
+  },
+  "temp_value": {
+   "ru": "Цветовая температура",
+   "en": "Color temperature"
+  },
+  "temp_value_v2": {
+   "ru": "Цветовая температура",
+   "en": "Color temperature"
+  },
+  "colour_data": {
+   "ru": "Цвет",
+   "en": "Color"
+  },
+  "colour_data_2": {
+   "ru": "Цвет 2",
+   "en": "Color 2"
+  },
+  "colour_data_v2": {
+   "ru": "Цвет",
+   "en": "Color"
+  },
+  "control_data": {
+   "ru": "Управление подсветкой",
+   "en": "Lighting control"
+  },
+  "scene_data": {
+   "ru": "Сцена",
+   "en": "Scene"
+  },
+  "scene_data_v2": {
+   "ru": "Сцена",
+   "en": "Scene"
+  },
+  "music_data": {
+   "ru": "Музыкальный режим",
+   "en": "Music mode"
+  },
+  "countdown": {
+   "ru": "Таймер обратного отсчёта",
+   "en": "Countdown"
+  },
+  "countdown_1": {
+   "ru": "Таймер 1",
+   "en": "Countdown 1"
+  },
+  "countdown_2": {
+   "ru": "Таймер 2",
+   "en": "Countdown 2"
+  },
+  "countdown_3": {
+   "ru": "Таймер 3",
+   "en": "Countdown 3"
+  },
+  "countdown_4": {
+   "ru": "Таймер 4",
+   "en": "Countdown 4"
+  },
+  "countdown_5": {
+   "ru": "Таймер 5",
+   "en": "Countdown 5"
+  },
+  "add_ele": {
+   "ru": "Электроэнергия",
+   "en": "Energy"
+  },
+  "forward_energy_total": {
+   "ru": "Прямая энергия (всего)",
+   "en": "Forward energy total"
+  },
+  "reverse_energy_total": {
+   "ru": "Обратная энергия (всего)",
+   "en": "Reverse energy total"
+  },
+  "balance_energy": {
+   "ru": "Баланс энергии",
+   "en": "Energy balance"
+  },
+  "charge_energy": {
+   "ru": "Заряд энергии",
+   "en": "Charge energy"
+  },
+  "cur_power": {
+   "ru": "Текущая мощность",
+   "en": "Current power"
+  },
+  "cur_voltage": {
+   "ru": "Текущее напряжение",
+   "en": "Current voltage"
+  },
+  "cur_current": {
+   "ru": "Текущий ток",
+   "en": "Current current"
+  },
+  "phase_a": {
+   "ru": "Фаза A",
+   "en": "Phase A"
+  },
+  "phase_b": {
+   "ru": "Фаза B",
+   "en": "Phase B"
+  },
+  "phase_c": {
+   "ru": "Фаза C",
+   "en": "Phase C"
+  },
+  "temp_current": {
+   "ru": "Текущая температура",
+   "en": "Current temperature"
+  },
+  "temp_current_f": {
+   "ru": "Текущая температура (°F)",
+   "en": "Current temperature (°F)"
+  },
+  "temp_set": {
+   "ru": "Целевая температура",
+   "en": "Target temperature"
+  },
+  "temp_set_f": {
+   "ru": "Целевая температура (°F)",
+   "en": "Target temperature (°F)"
+  },
+  "temp_unit_convert": {
+   "ru": "Единицы температуры",
+   "en": "Temperature unit"
+  },
+  "temp_correction": {
+   "ru": "Калибровка температуры",
+   "en": "Temperature calibration"
+  },
+  "temp_calibration": {
+   "ru": "Калибровка температуры",
+   "en": "Temperature calibration"
+  },
+  "humidity": {
+   "ru": "Влажность",
+   "en": "Humidity"
+  },
+  "humidity_set": {
+   "ru": "Целевая влажность",
+   "en": "Target humidity"
+  },
+  "humidity_indicator": {
+   "ru": "Индикатор влажности",
+   "en": "Humidity indicator"
+  },
+  "dehumidify_set_enum": {
+   "ru": "Режим осушения",
+   "en": "Dehumidify mode"
+  },
+  "dehumidify_set_value": {
+   "ru": "Целевая влажность осушения",
+   "en": "Dehumidify target"
+  },
+  "fan_speed_enum": {
+   "ru": "Скорость вентилятора",
+   "en": "Fan speed"
+  },
+  "fan_speed": {
+   "ru": "Скорость вентилятора (значение)",
+   "en": "Fan speed value"
+  },
+  "fan_mode": {
+   "ru": "Режим вентилятора",
+   "en": "Fan mode"
+  },
+  "fan_switch": {
+   "ru": "Вентилятор",
+   "en": "Fan switch"
+  },
+  "fan_countdown": {
+   "ru": "Таймер вентилятора",
+   "en": "Fan countdown"
+  },
+  "wind_speed": {
+   "ru": "Скорость обдува",
+   "en": "Wind speed"
+  },
+  "wind_speed_enum": {
+   "ru": "Скорость обдува",
+   "en": "Wind speed"
+  },
+  "wind_mode": {
+   "ru": "Режим обдува",
+   "en": "Wind mode"
+  },
+  "swing": {
+   "ru": "Качание",
+   "en": "Swing"
+  },
+  "swing_vertical": {
+   "ru": "Вертикальное качание",
+   "en": "Vertical swing"
+  },
+  "swing_horizontal": {
+   "ru": "Горизонтальное качание",
+   "en": "Horizontal swing"
+  },
+  "child_lock": {
+   "ru": "Блокировка от детей",
+   "en": "Child lock"
+  },
+  "sleep_mode": {
+   "ru": "Ночной режим",
+   "en": "Sleep mode"
+  },
+  "comfort_mode": {
+   "ru": "Комфортный режим",
+   "en": "Comfort mode"
+  },
+  "eco_mode": {
+   "ru": "Эко-режим",
+   "en": "Eco mode"
+  },
+  "boost_mode": {
+   "ru": "Турбо-режим",
+   "en": "Boost mode"
+  },
+  "manual_mode": {
+   "ru": "Ручной режим",
+   "en": "Manual mode"
+  },
+  "fault": {
+   "ru": "Неисправность",
+   "en": "Fault"
+  },
+  "alarm": {
+   "ru": "Тревога",
+   "en": "Alarm"
+  },
+  "alarm_set": {
+   "ru": "Настройка тревоги",
+   "en": "Alarm setting"
+  },
+  "alarm_set_1": {
+   "ru": "Настройка тревоги 1",
+   "en": "Alarm setting 1"
+  },
+  "alarm_set_2": {
+   "ru": "Настройка тревоги 2",
+   "en": "Alarm setting 2"
+  },
+  "buzzer": {
+   "ru": "Звуковой сигнал",
+   "en": "Buzzer"
+  },
+  "mute": {
+   "ru": "Без звука",
+   "en": "Mute"
+  },
+  "volume": {
+   "ru": "Громкость",
+   "en": "Volume"
+  },
+  "play": {
+   "ru": "Воспроизведение",
+   "en": "Play"
+  },
+  "pause": {
+   "ru": "Пауза",
+   "en": "Pause"
+  },
+  "battery_state": {
+   "ru": "Состояние батареи",
+   "en": "Battery state"
+  },
+  "battery_value": {
+   "ru": "Заряд батареи",
+   "en": "Battery level"
+  },
+  "battery_capacity": {
+   "ru": "Ёмкость батареи",
+   "en": "Battery capacity"
+  },
+  "battery_percentage": {
+   "ru": "Заряд батареи (%)",
+   "en": "Battery percentage"
+  },
+  "charge_state": {
+   "ru": "Состояние зарядки",
+   "en": "Charging state"
+  },
+  "doorcontact_state": {
+   "ru": "Датчик открытия",
+   "en": "Door/window contact"
+  },
+  "pir": {
+   "ru": "Датчик движения",
+   "en": "Motion sensor"
+  },
+  "pir_state": {
+   "ru": "Состояние датчика движения",
+   "en": "Motion state"
+  },
+  "motion_sensitivity": {
+   "ru": "Чувствительность движения",
+   "en": "Motion sensitivity"
+  },
+  "sensitivity": {
+   "ru": "Чувствительность",
+   "en": "Sensitivity"
+  },
+  "shock_state": {
+   "ru": "Датчик удара",
+   "en": "Shock sensor"
+  },
+  "smoke_state": {
+   "ru": "Датчик дыма",
+   "en": "Smoke sensor"
+  },
+  "gas_state": {
+   "ru": "Датчик газа",
+   "en": "Gas sensor"
+  },
+  "water_state": {
+   "ru": "Датчик протечки",
+   "en": "Water leak sensor"
+  },
+  "temp_alarm": {
+   "ru": "Температурная тревога",
+   "en": "Temperature alarm"
+  },
+  "co_state": {
+   "ru": "Датчик CO",
+   "en": "CO sensor"
+  },
+  "illuminance": {
+   "ru": "Освещённость",
+   "en": "Illuminance"
+  },
+  "lux": {
+   "ru": "Освещённость, лк",
+   "en": "Illuminance (lux)"
+  },
+  "start": {
+   "ru": "Старт",
+   "en": "Start"
+  },
+  "stop": {
+   "ru": "Стоп",
+   "en": "Stop"
+  },
+  "status": {
+   "ru": "Статус",
+   "en": "Status"
+  },
+  "percent_control": {
+   "ru": "Позиция, %",
+   "en": "Position (%)"
+  },
+  "percent_state": {
+   "ru": "Текущая позиция, %",
+   "en": "Current position (%)"
+  },
+  "control": {
+   "ru": "Управление",
+   "en": "Control"
+  },
+  "control_back": {
+   "ru": "Реверс направления",
+   "en": "Reverse direction"
+  },
+  "control_back_mode": {
+   "ru": "Режим реверса",
+   "en": "Reverse mode"
+  },
+  "work_state": {
+   "ru": "Рабочее состояние",
+   "en": "Work state"
+  },
+  "situation_set": {
+   "ru": "Сцена",
+   "en": "Situation"
+  },
+  "opening_mode": {
+   "ru": "Режим открытия",
+   "en": "Opening mode"
+  },
+  "motor_torque": {
+   "ru": "Крутящий момент",
+   "en": "Motor torque"
+  },
+  "power_go": {
+   "ru": "Запуск уборки",
+   "en": "Start cleaning"
+  },
+  "clean_record": {
+   "ru": "История уборки",
+   "en": "Cleaning record"
+  },
+  "seek_charge": {
+   "ru": "Поиск зарядной станции",
+   "en": "Seek charging dock"
+  },
+  "suction": {
+   "ru": "Мощность всасывания",
+   "en": "Suction"
+  },
+  "motion_switch": {
+   "ru": "Обнаружение движения",
+   "en": "Motion detection switch"
+  },
+  "record_switch": {
+   "ru": "Запись",
+   "en": "Recording switch"
+  },
+  "record_mode": {
+   "ru": "Режим записи",
+   "en": "Recording mode"
+  },
+  "sd_status": {
+   "ru": "Статус SD-карты",
+   "en": "SD card status"
+  },
+  "sd_format": {
+   "ru": "Форматирование SD-карты",
+   "en": "SD format"
+  },
+  "sd_storage": {
+   "ru": "Хранилище SD-карты",
+   "en": "SD storage"
+  },
+  "nightvision": {
+   "ru": "Ночная съёмка",
+   "en": "Night vision"
+  },
+  "floodlight": {
+   "ru": "Прожектор",
+   "en": "Floodlight"
+  },
+  "siren": {
+   "ru": "Сирена",
+   "en": "Siren"
+  },
+  "ptz_control": {
+   "ru": "Управление PTZ",
+   "en": "PTZ control"
+  },
+  "ptz_stop": {
+   "ru": "Остановка PTZ",
+   "en": "PTZ stop"
+  },
+  "zoom": {
+   "ru": "Зум",
+   "en": "Zoom"
+  },
+  "doorbell": {
+   "ru": "Звонок",
+   "en": "Doorbell"
+  },
+  "motion": {
+   "ru": "Движение",
+   "en": "Motion"
+  },
+  "recording": {
+   "ru": "Запись",
+   "en": "Recording"
+  },
+  "valve": {
+   "ru": "Клапан",
+   "en": "Valve"
+  },
+  "valve_state": {
+   "ru": "Состояние клапана",
+   "en": "Valve state"
+  },
+  "feed": {
+   "ru": "Кормление",
+   "en": "Feed"
+  },
+  "feed_state": {
+   "ru": "Состояние кормления",
+   "en": "Feed state"
+  },
+  "meal_plan": {
+   "ru": "Расписание кормления",
+   "en": "Meal plan"
+  },
+  "light": {
+   "ru": "Подсветка",
+   "en": "Light"
+  },
+  "light_bright": {
+   "ru": "Яркость подсветки",
+   "en": "Light brightness"
+  },
+  "power": {
+   "ru": "Питание",
+   "en": "Power"
+  },
+  "fan": {
+   "ru": "Вентилятор",
+   "en": "Fan"
+  },
+  "speed": {
+   "ru": "Скорость",
+   "en": "Speed"
+  },
+  "auto": {
+   "ru": "Авто",
+   "en": "Auto"
+  },
+  "holiday": {
+   "ru": "Отпуск",
+   "en": "Holiday"
+  },
+  "water_set": {
+   "ru": "Целевой уровень воды",
+   "en": "Target water level"
+  },
+  "water_level": {
+   "ru": "Уровень воды",
+   "en": "Water level"
+  },
+  "heat": {
+   "ru": "Нагрев",
+   "en": "Heat"
+  },
+  "settime": {
+   "ru": "Время работы",
+   "en": "Run time setting"
+  },
+  "ir_switch": {
+   "ru": "ИК-управление",
+   "en": "IR switch"
+  },
+  "air_conditioner": {
+   "ru": "Кондиционер (ИК)",
+   "en": "Air conditioner (IR)"
+  }
+ },
+ "categories": {
+  "dj": {
+   "ru": "Освещение",
+   "en": "Lighting"
+  },
+  "cz": {
+   "ru": "Розетки и удлинители",
+   "en": "Sockets and power strips"
+  },
+  "kg": {
+   "ru": "Выключатели",
+   "en": "Switches"
+  },
+  "tgq": {
+   "ru": "Камеры и видеонаблюдение",
+   "en": "Cameras"
+  },
+  "ms": {
+   "ru": "Шторы и жалюзи",
+   "en": "Curtains and blinds"
+  },
+  "fs": {
+   "ru": "Вентиляторы",
+   "en": "Fans"
+  },
+  "kt": {
+   "ru": "Кондиционеры",
+   "en": "Air conditioners"
+  },
+  "rs": {
+   "ru": "Водонагреватели",
+   "en": "Water heaters"
+  },
+  "wk": {
+   "ru": "Термостаты",
+   "en": "Thermostats"
+  },
+  "jyb": {
+   "ru": "Термостаты",
+   "en": "Thermostats"
+  },
+  "xny": {
+   "ru": "Энергетика",
+   "en": "Energy"
+  },
+  "mc": {
+   "ru": "Датчики",
+   "en": "Sensors"
+  },
+  "ws": {
+   "ru": "Датчики",
+   "en": "Sensors"
+  },
+  "rq": {
+   "ru": "Газовые датчики",
+   "en": "Gas detectors"
+  },
+  "znd": {
+   "ru": "Датчики",
+   "en": "Sensors"
+  }
+ },
+ "enum_values": {
+  "white": {
+   "ru": "Белый",
+   "en": "White"
+  },
+  "colour": {
+   "ru": "Цветной",
+   "en": "Colour"
+  },
+  "color": {
+   "ru": "Цветной",
+   "en": "Colour"
+  },
+  "scene": {
+   "ru": "Сцена",
+   "en": "Scene"
+  },
+  "music": {
+   "ru": "Музыка",
+   "en": "Music"
+  },
+  "auto": {
+   "ru": "Авто",
+   "en": "Auto"
+  },
+  "manual": {
+   "ru": "Ручной",
+   "en": "Manual"
+  },
+  "open": {
+   "ru": "Открыть",
+   "en": "Open"
+  },
+  "close": {
+   "ru": "Закрыть",
+   "en": "Close"
+  },
+  "stop": {
+   "ru": "Стоп",
+   "en": "Stop"
+  },
+  "on": {
+   "ru": "Вкл",
+   "en": "On"
+  },
+  "off": {
+   "ru": "Выкл",
+   "en": "Off"
+  },
+  "true": {
+   "ru": "Да",
+   "en": "True"
+  },
+  "false": {
+   "ru": "Нет",
+   "en": "False"
+  },
+  "warm": {
+   "ru": "Тёплый",
+   "en": "Warm"
+  },
+  "cold": {
+   "ru": "Холодный",
+   "en": "Cold"
+  },
+  "high": {
+   "ru": "Высокая",
+   "en": "High"
+  },
+  "mid": {
+   "ru": "Средняя",
+   "en": "Medium"
+  },
+  "low": {
+   "ru": "Низкая",
+   "en": "Low"
+  },
+  "strong": {
+   "ru": "Сильная",
+   "en": "Strong"
+  },
+  "normal": {
+   "ru": "Обычный",
+   "en": "Normal"
+  },
+  "sleep": {
+   "ru": "Сон",
+   "en": "Sleep"
+  },
+  "eco": {
+   "ru": "Эко",
+   "en": "Eco"
+  },
+  "boost": {
+   "ru": "Турбо",
+   "en": "Boost"
+  },
+  "comfort": {
+   "ru": "Комфорт",
+   "en": "Comfort"
+  },
+  "heat": {
+   "ru": "Нагрев",
+   "en": "Heat"
+  },
+  "cool": {
+   "ru": "Охлаждение",
+   "en": "Cool"
+  },
+  "dry": {
+   "ru": "Осушение",
+   "en": "Dry"
+  },
+  "fan": {
+   "ru": "Вентилятор",
+   "en": "Fan"
+  },
+  "small": {
+   "ru": "Маленький",
+   "en": "Small"
+  },
+  "large": {
+   "ru": "Большой",
+   "en": "Large"
+  },
+  "left": {
+   "ru": "Влево",
+   "en": "Left"
+  },
+  "right": {
+   "ru": "Вправо",
+   "en": "Right"
+  },
+  "up": {
+   "ru": "Вверх",
+   "en": "Up"
+  },
+  "down": {
+   "ru": "Вниз",
+   "en": "Down"
+  },
+  "horizontal": {
+   "ru": "Горизонтально",
+   "en": "Horizontal"
+  },
+  "vertical": {
+   "ru": "Вертикально",
+   "en": "Vertical"
+  },
+  "both": {
+   "ru": "Оба направления",
+   "en": "Both"
+  }
+ }
+}
